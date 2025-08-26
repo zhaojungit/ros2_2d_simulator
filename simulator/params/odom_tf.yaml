@@ -1,0 +1,25 @@
+/odom_tf:
+  ros__parameters:
+    odom_frame_id: odom
+    odometry_topic: odom
+    pose_x: 0.0
+    pose_y: 0.0
+    pose_yaw: 0.0
+    qos_overrides:
+      /parameter_events:
+        publisher:
+          depth: 1000
+          durability: volatile
+          history: keep_last
+          reliability: reliable
+      /tf:
+        publisher:
+          depth: 100
+          durability: volatile
+          history: keep_last
+          reliability: reliable
+    robot_frame_id: base_link
+    use_sim_time: false
+    velocity_topic: cmd_vel
+    world_frame_id: map
+    map_odom: true

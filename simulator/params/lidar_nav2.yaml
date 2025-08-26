@@ -1,0 +1,22 @@
+/simulator_lidar:
+  ros__parameters:
+    global_frame: map
+    lidar_frame: base_scan
+    max_angle: 1.57
+    max_distance: 80.0
+    min_angle: -1.57
+    min_distance: 0.05
+    noise: 0.001
+    odom_topic: /odom
+    qos_overrides:
+      /parameter_events:
+        publisher:
+          depth: 1000
+          durability: volatile
+          history: keep_last
+          reliability: reliable
+    rate: 10
+    size: 400
+    stage_map_topic: map
+    use_topic_odom: false
+

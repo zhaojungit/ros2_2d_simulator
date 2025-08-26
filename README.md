@@ -1,2 +1,8 @@
-# ros2_2d_simulator
-navigation2 2d_simulator
+# 软件名：ros2_2d_simulator
+
+--------
+
+## 版本号：0.0.1
+- 日期：2025年3月28日
+- 说明：用于ros2 nav2测试
+- 使用：需放在nav2同级目录下，然后退到工作空间colcon build 编译。
